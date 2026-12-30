@@ -1,0 +1,44 @@
+[
+  {
+    "file": "assets/common/anime/anime_01.jpg",
+    "title": "Attack on Titan",
+    "score": 8.5,
+    "year": 2013,
+    "episodes": 25
+  },
+  {
+    "file": "assets/common/anime/anime_02.jpg",
+    "title": "Demon Slayer: Kimetsu no Yaiba",
+    "score": 8.2,
+    "year": 2019,
+    "episodes": 26
+  },
+  {
+    "file": "assets/common/anime/anime_03.jpg",
+    "title": "JUJUTSU KAISEN",
+    "score": 8.3,
+    "year": 2020,
+    "episodes": 24
+  },
+  {
+    "file": "assets/common/anime/anime_04.jpg",
+    "title": "Death Note",
+    "score": 8.4,
+    "year": 2006,
+    "episodes": 37
+  },
+  {
+    "file": "assets/common/anime/anime_05.jpg",
+    "title": "My Hero Academia",
+    "score": 7.7,
+    "year": 2016,
+    "episodes": 13
+  },
+  {
+    "file": "assets/common/anime/anime_06.jpg",
+    "title": "Hunter x Hunter (2011)",
+    "score": 8.9,
+    "year": 2011,
+    "episodes": 148
+  }
+]

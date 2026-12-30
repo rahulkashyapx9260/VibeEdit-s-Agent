@@ -1,0 +1,112 @@
+[
+  {
+    "file": "common/avatars/chalchitra.svg",
+    "source": "DiceBear v9 API",
+    "license": "CC0 / DiceBear Free",
+    "url": "https://api.dicebear.com/9.x/avataaars/svg?seed=ChalchitraHost&clothing=blazerAndShirt&clothingColor=262e33&accessories=round&top=shortRound&backgroundColor=1b2222",
+    "fetchedAt": "2026-12-30T06:20:28.032Z"
+  },
+  {
+    "file": "common/avatars/other_ott.svg",
+    "source": "DiceBear v9 API",
+    "license": "CC0 / DiceBear Free",
+    "url": "https://api.dicebear.com/9.x/avataaars/svg?seed=PaidOttBoss&clothing=collarAndSweater&clothingColor=652126&accessories=wayfarers&top=shortFlat&eyebrows=angry&backgroundColor=241d1f",
+    "fetchedAt": "2026-12-30T06:20:28.143Z"
+  },
+  {
+    "file": "common/avatars/viewer.svg",
+    "source": "DiceBear v9 API",
+    "license": "CC0 / DiceBear Free",
+    "url": "https://api.dicebear.com/9.x/avataaars/svg?seed=MovieViewer&clothing=hoodie&clothingColor=3c4f5c&top=shortWaved&backgroundColor=171a20",
+    "fetchedAt": "2026-12-30T06:20:28.235Z"
+  },
+  {
+    "file": "common/avatars/host.svg",
+    "source": "DiceBear v9 API",
+    "license": "CC0 / DiceBear Free",
+    "url": "https://api.dicebear.com/9.x/notionists/svg?seed=VibeEditor&backgroundColor=1b1d24",
+    "fetchedAt": "2026-12-30T06:20:28.334Z"
+  },
+  {
+    "file": "common/anime/anime_01.jpg",
+    "source": "AniList GraphQL API",
+    "title": "Attack on Titan",
+    "url": "https://anilist.co/anime/16498",
+    "fetchedAt": "2026-12-30T06:20:39.442Z"
+  },
+  {
+    "file": "common/anime/anime_02.jpg",
+    "source": "AniList GraphQL API",
+    "title": "Demon Slayer: Kimetsu no Yaiba",
+    "url": "https://anilist.co/anime/101922",
+    "fetchedAt": "2026-12-30T06:20:39.481Z"
+  },
+  {
+    "file": "common/anime/anime_03.jpg",
+    "source": "AniList GraphQL API",
+    "title": "JUJUTSU KAISEN",
+    "url": "https://anilist.co/anime/113415",
+    "fetchedAt": "2026-12-30T06:20:39.527Z"
+  },
+  {
+    "file": "common/anime/anime_04.jpg",
+    "source": "AniList GraphQL API",
+    "title": "Death Note",
+    "url": "https://anilist.co/anime/1535",
+    "fetchedAt": "2026-12-30T06:20:39.567Z"
+  },
+  {
+    "file": "common/anime/anime_05.jpg",
+    "source": "AniList GraphQL API",
+    "title": "My Hero Academia",
+    "url": "https://anilist.co/anime/21459",
+    "fetchedAt": "2026-12-30T06:20:39.611Z"
+  },
+  {
+    "file": "common/anime/anime_06.jpg",
+    "source": "AniList GraphQL API",
+    "title": "Hunter x Hunter (2011)",
+    "url": "https://anilist.co/anime/11061",
+    "fetchedAt": "2026-12-30T06:20:39.698Z"
+  },
+  {
+    "file": "common/sfx/ov_whoosh.mp3",
+    "source": "Openverse (freesound)",
+    "title": "Suspense Whoosh/Transition 01",
+    "creator": "tyops",
+    "license": "by",
+    "attribution": "\"Suspense Whoosh/Transition 01\" by tyops is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/.",
+    "url": "https://freesound.org/people/tyops/sounds/275145",
+    "fetchedAt": "2026-12-30T06:20:43.873Z"
+  },
+  {
+    "file": "common/sfx/ov_pop.mp3",
+    "source": "Openverse (freesound)",
+    "title": "UI Button Click",
+    "creator": "benzix2",
+    "license": "cc0",
+    "attribution": "\"UI Button Click\" by benzix2 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+    "url": "https://freesound.org/people/benzix2/sounds/467951",
+    "fetchedAt": "2026-12-30T06:20:45.639Z"
+  },
+  {
+    "file": "common/sfx/ov_ding.mp3",
+    "source": "Openverse (freesound)",
+    "title": "Bell, Candle Damper, A (H4n).wav",
+    "creator": "InspectorJ",
+    "license": "by",
+    "attribution": "\"Bell, Candle Damper, A (H4n).wav\" by InspectorJ is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/.",
+    "url": "https://freesound.org/people/InspectorJ/sounds/411088",
+    "fetchedAt": "2026-12-30T06:20:48.141Z"
+  },
+  {
+    "file": "common/bgm/ov_bgm.mp3",
+    "source": "Openverse (freesound)",
+    "title": "Magic Bells Music Loop",
+    "creator": "orangefreesounds",
+    "license": "by",
+    "attribution": "\"Magic Bells Music Loop\" by orangefreesounds is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/.",
+    "url": "https://freesound.org/people/orangefreesounds/sounds/242082",
+    "fetchedAt": "2026-12-30T06:20:52.041Z"
+  }
+]
